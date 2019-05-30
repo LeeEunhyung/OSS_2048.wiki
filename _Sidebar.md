@@ -1,0 +1,5 @@
+* [[HOME]]
+    * [[How to run 2048]]
+    * [[How to play 2048]]
+* [[Documentation]]
+* [[FAQ]]
